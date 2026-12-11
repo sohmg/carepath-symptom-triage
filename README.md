@@ -53,8 +53,3 @@ This is an educational student prototype. The rules and thresholds are illustrat
 
 The current build uses a deterministic rules engine and option pickers as an offline-first fallback. The curated directory is static; Google Maps links open externally for directions. It does not claim to have a live LLM integration. The architecture is intentionally separated so an LLM can later be added for symptom extraction and natural-language phrasing, while emergency rules remain deterministic and take precedence.
 
-## Suggested next upgrades
-- Add an LLM adapter that extracts a strict JSON schema from free-text input; never let it make the final urgency decision.
-- Add clinician-reviewed red-flag rules and validated thresholds.
-- Add voice input and more Indian languages.
-- Add a clinician-consented visit summary.
